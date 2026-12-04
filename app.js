@@ -95,7 +95,7 @@
     if (idx === 0) {
       var ph = el('div', 'photo');
       var img = el('img');
-      img.src = 'img/jantar.webp';
+      img.src = 'jantar.webp';
       img.alt = 'Casal jantando no Praia Hall durante a Virada Praia';
       img.loading = 'lazy';
       img.className = 'kb';
